@@ -1,8 +1,8 @@
-# Hi, I'm Akinniyi 👋
+# Hi, I'm Opeyemi Akinniyi (You can call me Yemi) 👋
 
 I'm a PhD researcher in the ReMaDe Group (Cooper's Lab) at the University of Michigan.
 
-My interests are at the intersection of ML/AI, manufacturing, and scientific discovery, developing intelligent systems that can reason, experiment, and accelerate progress in the physical world.
+My interests are at the intersection of ML/AI, Manufacturing, and Sustainability. I identify opportunities to improve conventional manufacturing systems and processes with modern statistical techniques, harnessing the speed and wide range of possibilities that ML and AI have to offer.
 
 ---
 
